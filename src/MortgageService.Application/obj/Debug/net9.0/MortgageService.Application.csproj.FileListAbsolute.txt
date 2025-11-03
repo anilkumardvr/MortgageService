@@ -1,0 +1,15 @@
+C:\Windows\System32\MortgageService\src\MortgageService.Application\bin\Debug\net9.0\MortgageService.Application.deps.json
+C:\Windows\System32\MortgageService\src\MortgageService.Application\bin\Debug\net9.0\MortgageService.Application.dll
+C:\Windows\System32\MortgageService\src\MortgageService.Application\bin\Debug\net9.0\MortgageService.Application.pdb
+C:\Windows\System32\MortgageService\src\MortgageService.Application\bin\Debug\net9.0\MortgageService.Domain.dll
+C:\Windows\System32\MortgageService\src\MortgageService.Application\bin\Debug\net9.0\MortgageService.Domain.pdb
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\MortgageService.Application.csproj.AssemblyReference.cache
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\MortgageService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\MortgageService.Application.AssemblyInfoInputs.cache
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\MortgageService.Application.AssemblyInfo.cs
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\MortgageService.Application.csproj.CoreCompileInputs.cache
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\Mortgage.30D87E74.Up2Date
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\MortgageService.Application.dll
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\refint\MortgageService.Application.dll
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\MortgageService.Application.pdb
+C:\Windows\System32\MortgageService\src\MortgageService.Application\obj\Debug\net9.0\ref\MortgageService.Application.dll

@@ -1,0 +1,8 @@
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\MortgageService.WebApi.csproj.AssemblyReference.cache
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\MortgageService.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\MortgageService.WebApi.AssemblyInfoInputs.cache
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\MortgageService.WebApi.AssemblyInfo.cs
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\MortgageService.WebApi.csproj.CoreCompileInputs.cache
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\MortgageService.WebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Windows\System32\MortgageService\src\MortgageService.WebApi\obj\Debug\net9.0\MortgageService.WebApi.MvcApplicationPartsAssemblyInfo.cache

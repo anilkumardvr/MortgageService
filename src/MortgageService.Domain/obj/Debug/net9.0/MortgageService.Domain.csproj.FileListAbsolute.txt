@@ -1,0 +1,11 @@
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\bin\Debug\net9.0\MortgageService.Domain.deps.json
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\bin\Debug\net9.0\MortgageService.Domain.dll
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\bin\Debug\net9.0\MortgageService.Domain.pdb
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\MortgageService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\MortgageService.Domain.AssemblyInfoInputs.cache
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\MortgageService.Domain.AssemblyInfo.cs
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\MortgageService.Domain.csproj.CoreCompileInputs.cache
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\MortgageService.Domain.dll
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\refint\MortgageService.Domain.dll
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\MortgageService.Domain.pdb
+C:\Windows\System32\MortgageService\src\MortgageService.Domain\obj\Debug\net9.0\ref\MortgageService.Domain.dll
